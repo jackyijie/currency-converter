@@ -1,2 +1,34 @@
-# currency-converter
-currency converter
+# 三货币实时汇率计算器
+
+一个简洁、实用的三货币汇率计算器，支持人民币(CNY)、台币(TWD)和澳元(AUD)之间的实时转换。
+
+## 功能特点
+
+- 💱 三货币实时互转
+- 📊 显示所有货币对的实时汇率
+- 🔄 自动刷新汇率数据
+- 📱 响应式设计，适配手机和电脑
+- ⚡ 实时计算，无需点击按钮
+
+## 使用方法
+
+1. 在任意货币输入框输入金额
+2. 其他货币会自动计算并显示
+3. 点击"刷新汇率"按钮可手动更新最新汇率
+
+## 技术栈
+
+- 纯HTML + CSS + JavaScript
+- 使用免费的汇率API获取实时数据
+- 无需后端服务器
+
+## 数据来源
+
+汇率数据来自以下免费API：
+- Open Exchange Rates API
+- ExchangeRate.host
+- Frankfurter API (欧洲央行数据)
+
+## 在线访问
+
+访问地址: https://[你的用户名].github.io/currency-converter/
